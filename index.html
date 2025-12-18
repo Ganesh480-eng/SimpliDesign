@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpliDesign Interiors - Transform Your Space</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">SimpliDesign</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#designs">Designs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cta-btn" onclick="scrollToContact()">Get Started</button>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Transform Your Space Into Your Dream Home</h1>
+                <p>Experience world-class interior design with our expert team. From concept to completion, we bring your vision to life.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="scrollToContact()">Book Consultation</button>
+                    <button class="btn-secondary" onclick="scrollToProjects()">View Projects</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-bg.jpg" alt="Modern Interior Design" onerror="this.src='https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="250">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Expert Designers</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Years Experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <div class="step-icon">📅</div>
+                <h3>Book Appointment</h3>
+                <p>Schedule a free consultation with our design experts at your convenience.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <div class="step-icon">👥</div>
+                <h3>Meet Designers</h3>
+                <p>Connect with our talented designers who understand your vision and style.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <div class="step-icon">🎨</div>
+                <h3>Personalize Designs</h3>
+                <p>Customize every detail to match your taste and lifestyle perfectly.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <div class="step-icon">🏠</div>
+                <h3>Move In</h3>
+                <p>Watch your dream home come to life with our seamless execution.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section class="projects" id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="images/project1.jpg" alt="Hyderabad Villa" onerror="this.src='https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600'">
+                <div class="project-overlay">
+                    <h3>Luxury Villa - Hyderabad</h3>
+                    <p>Contemporary design with traditional elegance</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/project2.jpg" alt="Coimbatore Home" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600'">
+                <div class="project-overlay">
+                    <h3>Modern Home - Coimbatore</h3>
+                    <p>Minimalist design with maximum comfort</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/project3.jpg" alt="Bangalore Apartment" onerror="this.src='https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600'">
+                <div class="project-overlay">
+                    <h3>Chic Apartment - Bangalore</h3>
+                    <p>Urban sophistication meets functionality</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/project4.jpg" alt="Chennai Penthouse" onerror="this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600'">
+                <div class="project-overlay">
+                    <h3>Luxury Penthouse - Chennai</h3>
+                    <p>Panoramic views with premium finishes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Categories -->
+    <section class="designs" id="designs">
+        <h2 class="section-title">Popular Design Packages</h2>
+        <div class="designs-grid">
+            <div class="design-card">
+                <img src="images/design1.jpg" alt="2BHK Interior" onerror="this.src='https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500'">
+                <div class="design-info">
+                    <h3>2BHK Interior Design</h3>
+                    <p>Complete home makeover with modern aesthetics and smart storage solutions.</p>
+                    <div class="design-price">₹8 Lakhs*</div>
+                </div>
+            </div>
+            <div class="design-card">
+                <img src="images/design2.jpg" alt="3BHK Manager" onerror="this.src='https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=500'">
+                <div class="design-info">
+                    <h3>3BHK Premium Design</h3>
+                    <p>Luxury finishes with premium materials and contemporary styling.</p>
+                    <div class="design-price">₹15 Lakhs*</div>
+                </div>
+            </div>
+            <div class="design-card">
+                <img src="images/design3.jpg" alt="Modular Kitchen" onerror="this.src='https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=500'">
+                <div class="design-info">
+                    <h3>Modular Kitchen Design</h3>
+                    <p>Functional and stylish kitchen with premium appliances and fittings.</p>
+                    <div class="design-price">₹3 Lakhs*</div>
+                </div>
+            </div>
+            <div class="design-card">
+                <img src="images/design4.jpg" alt="Home Office" onerror="this.src='https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500'">
+                <div class="design-info">
+                    <h3>Home Office Design</h3>
+                    <p>Productive workspace with ergonomic furniture and smart organization.</p>
+                    <div class="design-price">₹2 Lakhs*</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <h2>Ready to Transform Your Home?</h2>
+        <p>Get a free consultation and quote from our expert designers today!</p>
+        <div class="cta-form">
+            <input type="text" placeholder="Your Name" id="userName">
+            <input type="email" placeholder="Your Email" id="userEmail">
+            <input type="tel" placeholder="Your Phone" id="userPhone">
+            <button class="btn-primary" onclick="submitForm()">Book Free Consultation</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SimpliDesign</h3>
+                <p>Transforming houses into dream homes with innovative design solutions.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#designs">Designs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Interior Design</a></li>
+                    <li><a href="#">Modular Kitchen</a></li>
+                    <li><a href="#">Home Renovation</a></li>
+                    <li><a href="#">Commercial Design</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📧 info@simplidesign.com</li>
+                    <li>📞 +91 98765 43210</li>
+                    <li>📍 Bangalore, India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SimpliDesign Interiors. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
